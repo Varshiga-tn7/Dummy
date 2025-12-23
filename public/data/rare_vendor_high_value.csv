@@ -1,0 +1,6 @@
+GL_Account,Vendor_ID,Vendor_Name,Transaction_Value_Cr,Days_Since_Last_Use,Verification_Status
+6001,V_RARE_1,Specialty Equipment Ltd,512.75,180,Pending
+6002,V_RARE_2,Consultant Group,345.20,120,Verified
+6003,V_RARE_3,Imported Materials Inc,678.45,210,Pending
+6004,V_RARE_4,Contract Services,289.60,90,Verified
+6005,V_RARE_5,One-Time Supplier,423.10,150,Unverified

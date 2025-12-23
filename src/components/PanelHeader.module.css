@@ -1,0 +1,123 @@
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0 12px 0;
+  margin-bottom: 16px;
+  border-bottom: 2px solid rgba(0, 212, 255, 0.2);
+  position: relative;
+  z-index: 5;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #E6F1FF;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.iconContainer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.iconButton {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00d4ff;
+  position: relative;
+  z-index: 20;
+  pointer-events: auto;
+}
+
+.iconButton:hover:not(:disabled) {
+  background-color: rgba(0, 212, 255, 0.15);
+  transform: scale(1.2);
+  box-shadow: 0 0 16px rgba(0, 212, 255, 0.5);
+}
+
+.iconButton:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.iconButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.icon {
+  display: inline-block;
+}
+
+.iconButton.loading {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .panelHeader {
+    padding: 12px 0 10px 0;
+    margin-bottom: 12px;
+  }
+
+  .title {
+    font-size: 14px;
+  }
+
+  .iconContainer {
+    gap: 8px;
+  }
+
+  .iconButton {
+    padding: 4px 8px;
+    font-size: 16px;
+  }
+
+  .iconButton:hover:not(:disabled) {
+    transform: scale(1.15);
+  }
+}
+
+@media (max-width: 480px) {
+  .panelHeader {
+    padding: 10px 0 8px 0;
+    margin-bottom: 10px;
+  }
+
+  .title {
+    font-size: 12px;
+  }
+
+  .iconContainer {
+    gap: 6px;
+  }
+
+  .iconButton {
+    padding: 4px 6px;
+    font-size: 14px;
+  }
+
+  .iconButton:hover:not(:disabled) {
+    transform: scale(1.1);
+  }
+}

@@ -1,0 +1,6 @@
+GL_Account,Vendor_ID,Vendor_Name,Vendor_Spend_Cr,Risk_Indicator
+1001,V001,Rajesh Electronics,125.50,High
+1002,V002,Kumar Manufacturing,89.75,Medium
+1003,V003,Sharma Textiles,156.25,Critical
+1004,V004,Gupta Logistics,45.30,Low
+1005,V005,Singh Components,198.10,Critical

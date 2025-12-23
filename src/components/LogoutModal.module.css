@@ -1,0 +1,79 @@
+.logoutModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.logoutModalContent {
+  background: linear-gradient(180deg, rgba(7, 27, 38, 0.95), rgba(10, 33, 56, 0.95));
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 300px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(2, 8, 23, 0.6);
+  backdrop-filter: blur(10px);
+}
+
+.logoutModalContent h3 {
+  color: #E6F1FF;
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.logoutModalContent p {
+  color: #b0d4f0;
+  margin: 0 0 24px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.logoutModalButtons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.logoutCancelButton {
+  padding: 8px 16px;
+  background: rgba(0, 212, 255, 0.1);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  border-radius: 6px;
+  color: #E6F1FF;
+  font-weight: 500;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logoutCancelButton:hover {
+  background: rgba(0, 212, 255, 0.2);
+  border-color: rgba(0, 212, 255, 0.5);
+}
+
+.logoutConfirmButton {
+  padding: 8px 16px;
+  background: #E50000;
+  border: none;
+  border-radius: 6px;
+  color: #E6F1FF;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logoutConfirmButton:hover {
+  background: #cc0000;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(229, 0, 0, 0.4);
+}
